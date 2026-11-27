@@ -1,0 +1,13 @@
+# secrets and personal setup
+.env
+config.json
+# environment
+.venv/
+__pycache__/
+*.out
+# your survey data and results (floor plan, camera locations, BSSIDs): keep local
+data/
+output/
+# phone/WiGLE exports contain GPS
+wigle*/
+*WiGLE*

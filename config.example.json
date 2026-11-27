@@ -1,0 +1,105 @@
+{
+  "home_assistant": {
+    "map_camera": "camera.YOUR_VACUUM_map",
+    "vacuum": "vacuum.YOUR_VACUUM"
+  },
+  "aps": {
+    "AP1": {
+      "name": "First AP",
+      "position_mm": [
+        0,
+        0
+      ],
+      "bssids": {
+        "5 GHz": "aa:bb:cc:00:00:01",
+        "2.4 GHz": "aa:bb:cc:00:00:02"
+      }
+    },
+    "AP2": {
+      "name": "Second AP",
+      "position_mm": [
+        5000,
+        -5000
+      ],
+      "bssids": {
+        "5 GHz": "aa:bb:cc:00:01:01",
+        "2.4 GHz": "aa:bb:cc:00:01:02"
+      }
+    }
+  },
+  "closet_mm": [
+    0,
+    -3000
+  ],
+  "devices": {
+    "Example camera": {
+      "position_mm": [
+        1000,
+        1000
+      ],
+      "ap": "AP1",
+      "band": 5,
+      "ucg_dbm": -60
+    }
+  },
+  "overlay": {
+    "_note": "optional: pixel positions on a satellite/floor-plan overlay image paired with Dreame map pixels (>= 3 pairs)",
+    "pairs": {
+      "AP1": [
+        [
+          100,
+          100
+        ],
+        [
+          50,
+          50
+        ]
+      ],
+      "AP2": [
+        [
+          400,
+          300
+        ],
+        [
+          250,
+          200
+        ]
+      ],
+      "closet": [
+        [
+          250,
+          200
+        ],
+        [
+          120,
+          120
+        ]
+      ]
+    },
+    "room_labels": {},
+    "points": {
+      "First AP": [
+        100,
+        100
+      ],
+      "Second AP": [
+        400,
+        300
+      ]
+    },
+    "ucg_dbm": {}
+  },
+  "plot_extra_mm": {},
+  "reference_spot_mm": [
+    1000,
+    -3000
+  ],
+  "map_calibration": {
+    "_note": "from the map camera's calibration_points in dreame_map.json: pixel of vacuum (0,0) and pixels per mm",
+    "origin_px": [
+      94,
+      305
+    ],
+    "px_per_mm": 0.08
+  }
+}
